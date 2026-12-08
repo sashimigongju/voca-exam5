@@ -1,0 +1,522 @@
+{
+  "file_name": "중1_천재(소)_8과.json",
+  "source_document": "(2022개정) 2026년 중2 천재(소영순) 8과 WORD TEST",
+  "stage1_word_list": [
+    {
+      "english": "carry",
+      "korean": "~을 나르다"
+    },
+    {
+      "english": "flea market",
+      "korean": "벼룩 시장"
+    },
+    {
+      "english": "donate",
+      "korean": "~을 기부하다"
+    },
+    {
+      "english": "look for ~",
+      "korean": "~을 찾다"
+    },
+    {
+      "english": "drumstick",
+      "korean": "북채, 드럼스틱"
+    },
+    {
+      "english": "performance",
+      "korean": "공연"
+    },
+    {
+      "english": "festival",
+      "korean": "축제"
+    },
+    {
+      "english": "stage",
+      "korean": "무대"
+    },
+    {
+      "english": "set ~ up",
+      "korean": "~을 설치하다"
+    },
+    {
+      "english": "thanks to ~",
+      "korean": "~덕분에"
+    },
+    {
+      "english": "appreciate",
+      "korean": "~에 대해 감사해 하다"
+    },
+    {
+      "english": "take a break",
+      "korean": "잠시 쉬다"
+    },
+    {
+      "english": "must",
+      "korean": "~임에 틀림없다"
+    },
+    {
+      "english": "waiting room",
+      "korean": "대기실"
+    },
+    {
+      "english": "turn",
+      "korean": "차례, 순번"
+    },
+    {
+      "english": "through",
+      "korean": "~을 지나서, 통과하여"
+    },
+    {
+      "english": "ground",
+      "korean": "땅, 바닥"
+    },
+    {
+      "english": "slippery",
+      "korean": "미끄러운"
+    },
+    {
+      "english": "push",
+      "korean": "~을 밀다"
+    },
+    {
+      "english": "wheelchair",
+      "korean": "휠체어"
+    },
+    {
+      "english": "president",
+      "korean": "회장"
+    },
+    {
+      "english": "hold",
+      "korean": "~을 개최하다"
+    },
+    {
+      "english": "bake sale",
+      "korean": "빵 바자회"
+    },
+    {
+      "english": "in need",
+      "korean": "도움이 필요한"
+    },
+    {
+      "english": "success",
+      "korean": "성공"
+    },
+    {
+      "english": "sale",
+      "korean": "판매"
+    },
+    {
+      "english": "local",
+      "korean": "지역의, 현지의"
+    },
+    {
+      "english": "community",
+      "korean": "지역 사회, 주민"
+    },
+    {
+      "english": "sparrow",
+      "korean": "참새"
+    },
+    {
+      "english": "sock",
+      "korean": "양말"
+    },
+    {
+      "english": "village",
+      "korean": "마을"
+    },
+    {
+      "english": "Scotland",
+      "korean": "스코틀랜드"
+    },
+    {
+      "english": "close",
+      "korean": "가까운, 친한; ~을 닫다, 끝내다"
+    },
+    {
+      "english": "pocket",
+      "korean": "주머니"
+    },
+    {
+      "english": "own",
+      "korean": "~을 소유하다"
+    },
+    {
+      "english": "sometimes",
+      "korean": "가끔"
+    },
+    {
+      "english": "used to + verb",
+      "korean": "~했었다, ~였다"
+    },
+    {
+      "english": "customer",
+      "korean": "손님, 고객"
+    },
+    {
+      "english": "recently",
+      "korean": "최근에"
+    },
+    {
+      "english": "villager",
+      "korean": "마을 사람"
+    },
+    {
+      "english": "department store",
+      "korean": "백화점"
+    },
+    {
+      "english": "be covered with ~",
+      "korean": "~로 덮여 있다"
+    },
+    {
+      "english": "raise",
+      "korean": "~을 들어 올리다"
+    },
+    {
+      "english": "one by one",
+      "korean": "하나씩"
+    },
+    {
+      "english": "in front of ~",
+      "korean": "~의 앞에서"
+    },
+    {
+      "english": "machine",
+      "korean": "기계"
+    },
+    {
+      "english": "tiny",
+      "korean": "아주 작은"
+    },
+    {
+      "english": "pair",
+      "korean": "쌍, 짝"
+    },
+    {
+      "english": "pop out",
+      "korean": "튀어나오다"
+    },
+    {
+      "english": "stripe",
+      "korean": "줄무늬"
+    },
+    {
+      "english": "more and more",
+      "korean": "점점 더 많은"
+    },
+    {
+      "english": "shake",
+      "korean": "떨다, 떨리다"
+    },
+    {
+      "english": "weather",
+      "korean": "날씨"
+    },
+    {
+      "english": "realize",
+      "korean": "~을 깨닫다"
+    },
+    {
+      "english": "use ~ up",
+      "korean": "~을 다 써 버리다"
+    },
+    {
+      "english": "wool",
+      "korean": "털실"
+    },
+    {
+      "english": "as soon as",
+      "korean": "~하자마자"
+    },
+    {
+      "english": "hurry to ~",
+      "korean": "~로 서둘러 가다"
+    },
+    {
+      "english": "anywhere",
+      "korean": "어디에서도, 어디든"
+    },
+    {
+      "english": "strange",
+      "korean": "이상한"
+    },
+    {
+      "english": "happen",
+      "korean": "일어나다, 발생하다"
+    },
+    {
+      "english": "honestly",
+      "korean": "솔직히, 정직하게"
+    },
+    {
+      "english": "silently",
+      "korean": "조용히"
+    },
+    {
+      "english": "after a while",
+      "korean": "잠시 후"
+    },
+    {
+      "english": "bring ~ together",
+      "korean": "~을 모으다"
+    },
+    {
+      "english": "return",
+      "korean": "~을 돌려주다"
+    },
+    {
+      "english": "add",
+      "korean": "~을 덧붙여 말하다"
+    },
+    {
+      "english": "trouble",
+      "korean": "문제, 곤란"
+    },
+    {
+      "english": "in trouble",
+      "korean": "곤경에 처한"
+    },
+    {
+      "english": "pile",
+      "korean": "~을 쌓다, 쌓아올리다"
+    },
+    {
+      "english": "knock",
+      "korean": "(문 등을) 두드리는 소리"
+    },
+    {
+      "english": "rush",
+      "korean": "급히 움직이다"
+    },
+    {
+      "english": "finally",
+      "korean": "드디어, 마침내"
+    },
+    {
+      "english": "be crowded with ~",
+      "korean": "~로 붐비다"
+    },
+    {
+      "english": "heart",
+      "korean": "마음, 가슴"
+    },
+    {
+      "english": "come back",
+      "korean": "돌아오다"
+    },
+    {
+      "english": "gift",
+      "korean": "선물"
+    }
+  ],
+  "stage3_english_definitions": [
+    {
+      "english": "turn",
+      "definition": "the time when someone is allowed or expected to do something as part of a sequence"
+    },
+    {
+      "english": "trouble",
+      "definition": "problems or difficulties that cause worry or inconvenience"
+    },
+    {
+      "english": "donate",
+      "definition": "to give money, food, clothes, etc. to a person or organization without asking for payment"
+    },
+    {
+      "english": "carry",
+      "definition": "to hold something and take it from one place to another"
+    },
+    {
+      "english": "wheelchair",
+      "definition": "a chair with wheels used by someone who cannot walk easily"
+    },
+    {
+      "english": "machine",
+      "definition": "a device that uses power to perform a particular task"
+    },
+    {
+      "english": "rush",
+      "definition": "to move or do something very quickly because there is little time"
+    },
+    {
+      "english": "close",
+      "part_of_speech": "verb",
+      "definition": "to shut something such as a door, window, or container"
+    },
+    {
+      "english": "village",
+      "definition": "a very small town, usually located in the countryside"
+    },
+    {
+      "english": "department store",
+      "definition": "a large shop divided into sections that sell many different kinds of goods"
+    },
+    {
+      "english": "weather",
+      "definition": "the condition of the air and atmosphere at a particular place and time"
+    },
+    {
+      "english": "happen",
+      "definition": "to take place, especially without being planned"
+    },
+    {
+      "english": "performance",
+      "definition": "an act of presenting a play, concert, or other form of entertainment to an audience"
+    },
+    {
+      "english": "hold",
+      "definition": "to organize and make an event, meeting, or activity happen"
+    },
+    {
+      "english": "sale",
+      "definition": "the act of selling goods or services in exchange for money"
+    },
+    {
+      "english": "raise",
+      "definition": "to lift or move something to a higher position"
+    },
+    {
+      "english": "customer",
+      "definition": "a person who buys goods or services from a shop or business"
+    },
+    {
+      "english": "appreciate",
+      "definition": "to be grateful for something that someone has done"
+    },
+    {
+      "english": "flea market",
+      "definition": "a market where people sell old or used goods"
+    },
+    {
+      "english": "ground",
+      "definition": "the solid surface of the earth"
+    },
+    {
+      "english": "pocket",
+      "definition": "a small cloth container sewn into or onto clothing for carrying small objects"
+    },
+    {
+      "english": "pair",
+      "definition": "two similar or connected things that are used or considered together"
+    },
+    {
+      "english": "heart",
+      "definition": "the part of a person that is considered to contain their deepest feelings"
+    },
+    {
+      "english": "community",
+      "definition": "all the people who live in a particular area"
+    },
+    {
+      "english": "in trouble",
+      "definition": "in a difficult situation or likely to be punished"
+    },
+    {
+      "english": "slippery",
+      "definition": "smooth, wet, or icy and difficult to stand or walk on without sliding"
+    },
+    {
+      "english": "festival",
+      "definition": "a special event with music, food, performances, and other activities"
+    },
+    {
+      "english": "stage",
+      "definition": "a raised area where actors, musicians, or other performers appear before an audience"
+    },
+    {
+      "english": "set ~ up",
+      "definition": "to put equipment or furniture in position so that it is ready to use"
+    },
+    {
+      "english": "push",
+      "definition": "to use force to move someone or something away from you or in a particular direction"
+    },
+    {
+      "english": "gift",
+      "definition": "something that is given to someone without expecting payment"
+    },
+    {
+      "english": "president",
+      "definition": "the person who is in charge of an organization, group, or club"
+    },
+    {
+      "english": "sparrow",
+      "definition": "a small brown or gray bird that is commonly found near people"
+    },
+    {
+      "english": "stripe",
+      "definition": "a long, narrow line of a different color from the area around it"
+    },
+    {
+      "english": "add",
+      "definition": "to say something more after already speaking"
+    },
+    {
+      "english": "success",
+      "definition": "the achievement of something that you have been trying to do"
+    },
+    {
+      "english": "villager",
+      "definition": "a person who lives in a small rural community"
+    },
+    {
+      "english": "local",
+      "definition": "connected with a particular area, especially the area where someone lives"
+    },
+    {
+      "english": "shake",
+      "definition": "to move quickly from side to side, often because of cold, fear, or excitement"
+    },
+    {
+      "english": "wool",
+      "definition": "thick thread made from the hair of sheep and used for making clothes"
+    },
+    {
+      "english": "realize",
+      "definition": "to become aware of or understand a fact or situation"
+    },
+    {
+      "english": "strange",
+      "definition": "unusual or unexpected and difficult to understand"
+    },
+    {
+      "english": "sock",
+      "definition": "a piece of clothing worn on the foot, usually inside a shoe"
+    },
+    {
+      "english": "own",
+      "definition": "to have something that legally belongs to you"
+    },
+    {
+      "english": "silently",
+      "definition": "without speaking or making any sound"
+    },
+    {
+      "english": "pile",
+      "definition": "to place things on top of one another"
+    },
+    {
+      "english": "pop out",
+      "definition": "to come out or appear suddenly"
+    },
+    {
+      "english": "honestly",
+      "definition": "in a truthful and sincere way"
+    },
+    {
+      "english": "close",
+      "part_of_speech": "adjective",
+      "definition": "having a strong and friendly relationship"
+    },
+    {
+      "english": "return",
+      "definition": "to give something back to its owner"
+    },
+    {
+      "english": "tiny",
+      "definition": "extremely small in size"
+    }
+  ]
+}
