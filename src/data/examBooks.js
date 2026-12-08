@@ -2,6 +2,8 @@ import advanced from './dayWords.json'
 import suneung from './suneungWords.json'
 import middle1Unit7 from './middle1Unit7.json'
 import middle1Unit8 from './middle1Unit8.json'
+import chunjaeUnit7 from './chunjaeLeeMiddle1Unit7.json'
+import chunjaeUnit8 from './chunjaeLeeMiddle1Unit8.json'
 import middle2Unit7 from './middle2Unit7.json'
 import middle2Unit8 from './middle2Unit8.json'
 import { vocabItems, definitionItems } from './vocabulary'
@@ -27,6 +29,13 @@ function lesson(number, words, definitions) {
 
 function textbookUnit(number, data) {
   return lesson(number, data.english_to_korean, data.english_definitions)
+}
+
+function chunjaeUnit(number, words, definitions) {
+  return lesson(number,
+    words.map(({ english, korean }) => ({ word: english, meaning: korean })),
+    definitions.map(row => ({ word: row.word ?? row.english, definition: row.definition })),
+  )
 }
 
 function middle2Unit(number, words, defs) {
@@ -64,6 +73,10 @@ export const BOOKS = [
   { id: 'advanced', name: '고난도 VOCA', limit: 120, entries: dayEntries(advanced.days) },
   { id: 'middle1', name: '동아(윤정미) 중1', entries: [
     ...textbookUnit(7, middle1Unit7), ...textbookUnit(8, middle1Unit8),
+  ] },
+  { id: 'chunjae-lee-middle1', name: '천재(이) 중1', entries: [
+    ...chunjaeUnit(7, chunjaeUnit7.step1_word_list, chunjaeUnit7.step3_english_definitions),
+    ...chunjaeUnit(8, chunjaeUnit8.stage1_word_list, chunjaeUnit8.stage3_english_definitions),
   ] },
   { id: 'middle2', name: '동아(윤정미) 중2', entries: [
     ...middle2Unit(5, vocabItems, definitionItems), ...middle2Unit(6, vocab6Items, definition6Items),

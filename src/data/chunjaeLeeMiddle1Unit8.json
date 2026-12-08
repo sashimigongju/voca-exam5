@@ -1,0 +1,351 @@
+{
+  "unit": "중1_천재(이)_8과",
+  "stage1_word_list": [
+    {
+      "english": "thirsty",
+      "korean": "목이 마른, 갈증이 나는"
+    },
+    {
+      "english": "drink",
+      "korean": "음료, 마실 것"
+    },
+    {
+      "english": "umbrella",
+      "korean": "우산"
+    },
+    {
+      "english": "check",
+      "korean": "확인하다"
+    },
+    {
+      "english": "headache",
+      "korean": "두통"
+    },
+    {
+      "english": "first aid station",
+      "korean": "응급 치료소"
+    },
+    {
+      "english": "present",
+      "korean": "선물"
+    },
+    {
+      "english": "have ~ in mind",
+      "korean": "~을 염두에 두다"
+    },
+    {
+      "english": "glove",
+      "korean": "장갑"
+    },
+    {
+      "english": "these days",
+      "korean": "요즘에"
+    },
+    {
+      "english": "scarf",
+      "korean": "목도리"
+    },
+    {
+      "english": "perfect",
+      "korean": "완벽한"
+    },
+    {
+      "english": "hedgehog",
+      "korean": "고슴도치"
+    },
+    {
+      "english": "excited",
+      "korean": "신이 난, 흥분한"
+    },
+    {
+      "english": "on one's way to ~",
+      "korean": "~로 가는 길에"
+    },
+    {
+      "english": "a lot of",
+      "korean": "많은"
+    },
+    {
+      "english": "when",
+      "korean": "~할 때"
+    },
+    {
+      "english": "enter",
+      "korean": "~로 들어가다"
+    },
+    {
+      "english": "classroom",
+      "korean": "교실"
+    },
+    {
+      "english": "look at ~",
+      "korean": "~을 보다"
+    },
+    {
+      "english": "spine",
+      "korean": "(동·식물의) 가시"
+    },
+    {
+      "english": "curiously",
+      "korean": "호기심을 갖고, 궁금한 듯이"
+    },
+    {
+      "english": "lunchtime",
+      "korean": "점심시간"
+    },
+    {
+      "english": "classmate",
+      "korean": "반 친구, 급우"
+    },
+    {
+      "english": "kick",
+      "korean": "차다"
+    },
+    {
+      "english": "catch",
+      "korean": "잡다, 받다"
+    },
+    {
+      "english": "go + adjective",
+      "korean": "가다; ~한 상태가 되다"
+    },
+    {
+      "english": "flat",
+      "korean": "바람이 빠진, 펑크 난"
+    },
+    {
+      "english": "not ~ anymore",
+      "korean": "더 이상 ~않다"
+    },
+    {
+      "english": "inside",
+      "korean": "안으로, 안에"
+    },
+    {
+      "english": "leave",
+      "korean": "~을 떠나다"
+    },
+    {
+      "english": "playground",
+      "korean": "운동장"
+    },
+    {
+      "english": "alone",
+      "korean": "혼자인, 홀로"
+    },
+    {
+      "english": "find",
+      "korean": "발견하다"
+    },
+    {
+      "english": "friendly",
+      "korean": "친절한, 상냥한"
+    },
+    {
+      "english": "wave",
+      "korean": "손을 흔들다"
+    },
+    {
+      "english": "sit",
+      "korean": "앉다"
+    },
+    {
+      "english": "next to ~",
+      "korean": "~ 옆에"
+    },
+    {
+      "english": "hurt",
+      "korean": "~를 다치게 하다"
+    },
+    {
+      "english": "again",
+      "korean": "다시, 한번 더"
+    },
+    {
+      "english": "nobody",
+      "korean": "아무도 …않다"
+    },
+    {
+      "english": "because of ~",
+      "korean": "~ 때문에"
+    },
+    {
+      "english": "feel",
+      "korean": "~하게 느끼다"
+    },
+    {
+      "english": "a few",
+      "korean": "몇몇의, 약간의"
+    },
+    {
+      "english": "week",
+      "korean": "주, 일주일"
+    },
+    {
+      "english": "back",
+      "korean": "뒤, 뒤쪽"
+    },
+    {
+      "english": "birthday",
+      "korean": "생일"
+    },
+    {
+      "english": "without",
+      "korean": "~ 없이"
+    },
+    {
+      "english": "lonely",
+      "korean": "외로운, 쓸쓸한"
+    },
+    {
+      "english": "wear",
+      "korean": "입고 있다, 몸에 걸치다"
+    },
+    {
+      "english": "wait for ~",
+      "korean": "~을 기다리다"
+    },
+    {
+      "english": "sponge",
+      "korean": "스펀지"
+    },
+    {
+      "english": "jacket",
+      "korean": "자켓, 외투"
+    },
+    {
+      "english": "surprised",
+      "korean": "놀라는, 놀란"
+    },
+    {
+      "english": "gladly",
+      "korean": "기뻐하며, 기꺼이"
+    },
+    {
+      "english": "put ~ on",
+      "korean": "~을 입다[착용하다]"
+    },
+    {
+      "english": "hug",
+      "korean": "껴안다, 포옹하다"
+    },
+    {
+      "english": "spread",
+      "korean": "퍼지다, 번지다"
+    }
+  ],
+  "stage3_english_definitions": [
+    {
+      "english": "thirsty",
+      "definition": "wanting or needing something to drink"
+    },
+    {
+      "english": "drink",
+      "definition": "something you can drink, like water or juice"
+    },
+    {
+      "english": "headache",
+      "definition": "a pain inside your head"
+    },
+    {
+      "english": "present",
+      "definition": "something you give to someone on a special day"
+    },
+    {
+      "english": "glove",
+      "definition": "something you wear on your hand to keep it warm or safe"
+    },
+    {
+      "english": "hedgehog",
+      "definition": "a small animal with many sharp spines on its back"
+    },
+    {
+      "english": "enter",
+      "definition": "to go into a place"
+    },
+    {
+      "english": "spine",
+      "definition": "one of the sharp pointed structures on an animal's back"
+    },
+    {
+      "english": "curiously",
+      "definition": "in a way that shows you want to know something"
+    },
+    {
+      "english": "kick",
+      "definition": "to hit something with your foot"
+    },
+    {
+      "english": "catch",
+      "definition": "to take and hold something that is moving"
+    },
+    {
+      "english": "flat",
+      "definition": "not having air inside"
+    },
+    {
+      "english": "leave",
+      "definition": "to go away from a place"
+    },
+    {
+      "english": "playground",
+      "definition": "an outdoor area where children can play"
+    },
+    {
+      "english": "alone",
+      "definition": "without other people"
+    },
+    {
+      "english": "friendly",
+      "definition": "kind and warm to others"
+    },
+    {
+      "english": "wave",
+      "definition": "to move your hand from side to side to greet someone"
+    },
+    {
+      "english": "hurt",
+      "definition": "to make someone feel pain"
+    },
+    {
+      "english": "nobody",
+      "definition": "not any person; no one"
+    },
+    {
+      "english": "week",
+      "definition": "a period of seven days"
+    },
+    {
+      "english": "lonely",
+      "definition": "feeling sad because you are alone"
+    },
+    {
+      "english": "sponge",
+      "definition": "a soft material that soaks up water"
+    },
+    {
+      "english": "surprised",
+      "definition": "feeling shocked or amazed because something unexpected happened"
+    },
+    {
+      "english": "gladly",
+      "definition": "in a happy or willing way"
+    },
+    {
+      "english": "put ~ on",
+      "definition": "to place something on your body to wear it"
+    },
+    {
+      "english": "hug",
+      "definition": "to hold someone in your arms to show love or care"
+    },
+    {
+      "english": "spread",
+      "definition": "to move outward to cover a wider area"
+    },
+    {
+      "english": "scarf",
+      "definition": "a piece of cloth you wear around your neck"
+    }
+  ]
+}
