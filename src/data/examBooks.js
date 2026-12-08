@@ -4,6 +4,7 @@ import middle1Unit7 from './middle1Unit7.json'
 import middle1Unit8 from './middle1Unit8.json'
 import chunjaeUnit7 from './chunjaeLeeMiddle1Unit7.json'
 import chunjaeUnit8 from './chunjaeLeeMiddle1Unit8.json'
+import chunjaeSoUnit7 from './chunjaeSoMiddle1Unit7.json'
 import middle2Unit7 from './middle2Unit7.json'
 import middle2Unit8 from './middle2Unit8.json'
 import { vocabItems, definitionItems } from './vocabulary'
@@ -78,6 +79,8 @@ export const BOOKS = [
     ...chunjaeUnit(7, chunjaeUnit7.step1_word_list, chunjaeUnit7.step3_english_definitions),
     ...chunjaeUnit(8, chunjaeUnit8.stage1_word_list, chunjaeUnit8.stage3_english_definitions),
   ] },
+  { id: 'chunjae-so-middle1', name: '천재(소) 중1',
+    entries: chunjaeUnit(7, chunjaeSoUnit7.stage1_word_list, chunjaeSoUnit7.stage3_definitions) },
   { id: 'middle2', name: '동아(윤정미) 중2', entries: [
     ...middle2Unit(5, vocabItems, definitionItems), ...middle2Unit(6, vocab6Items, definition6Items),
     ...textbookUnit(7, middle2Unit7), ...textbookUnit(8, middle2Unit8),
