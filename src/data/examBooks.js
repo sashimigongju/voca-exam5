@@ -2,6 +2,7 @@ import advanced from './dayWords.json'
 import suneung from './suneungWords.json'
 import middle1Unit7 from './middle1Unit7.json'
 import middle1Unit8 from './middle1Unit8.json'
+import dongaLeeMiddle1 from './dongaLeeMiddle1.json'
 import chunjaeUnit7 from './chunjaeLeeMiddle1Unit7.json'
 import chunjaeUnit8 from './chunjaeLeeMiddle1Unit8.json'
 import chunjaeSoUnit7 from './chunjaeSoMiddle1Unit7.json'
@@ -76,6 +77,13 @@ export const BOOKS = [
   { id: 'middle1', name: '동아(윤정미) 중1', entries: [
     ...textbookUnit(7, middle1Unit7), ...textbookUnit(8, middle1Unit8),
   ] },
+  { id: 'donga-lee-middle1', name: '동아(이병민) 중1',
+    entries: dongaLeeMiddle1.units.flatMap(({ unit, word_list, english_definitions }) =>
+      lesson(unit,
+        word_list.map(({ en, ko }) => ({ word: en, meaning: ko })),
+        english_definitions.map(({ en, definition }) => ({ word: en, definition })),
+      )),
+  },
   { id: 'chunjae-lee-middle1', name: '천재(이) 중1', entries: [
     ...chunjaeUnit(7, chunjaeUnit7.step1_word_list, chunjaeUnit7.step3_english_definitions),
     ...chunjaeUnit(8, chunjaeUnit8.stage1_word_list, chunjaeUnit8.stage3_english_definitions),

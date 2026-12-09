@@ -1,0 +1,884 @@
+{
+  "filename": "중1_동아(이병민)_7-8과_단어장.json",
+  "textbook": "중1 동아(이병민)",
+  "source_files": [
+    "(2022개정)2025년_중1_동아(이병민)_7과_[03]WORD TEST.pdf [1]",
+    "(2022개정)2025년_중1_동아(이병민)_8과_[03]WORD TEST.pdf [2]"
+  ],
+  "units": [
+    {
+      "unit": 7,
+      "word_list": [
+        {
+          "en": "festival",
+          "ko": "축제"
+        },
+        {
+          "en": "fun",
+          "ko": "재미있는"
+        },
+        {
+          "en": "look at ~",
+          "ko": "~을 보다"
+        },
+        {
+          "en": "photo",
+          "ko": "사진"
+        },
+        {
+          "en": "wonderful",
+          "ko": "멋진, 훌륭한"
+        },
+        {
+          "en": "cool",
+          "ko": "멋진"
+        },
+        {
+          "en": "voice",
+          "ko": "목소리"
+        },
+        {
+          "en": "beautiful",
+          "ko": "아름다운"
+        },
+        {
+          "en": "magic",
+          "ko": "마술의"
+        },
+        {
+          "en": "amazing",
+          "ko": "놀라운"
+        },
+        {
+          "en": "design",
+          "ko": "디자인"
+        },
+        {
+          "en": "look great on ~",
+          "ko": "~에게 잘 어울리다"
+        },
+        {
+          "en": "picture",
+          "ko": "그림"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "only",
+          "ko": "오직, 단지"
+        },
+        {
+          "en": "rabbit",
+          "ko": "토끼"
+        },
+        {
+          "en": "interesting",
+          "ko": "흥미로운"
+        },
+        {
+          "en": "different",
+          "ko": "다른"
+        },
+        {
+          "en": "same",
+          "ko": "같은, 동일한"
+        },
+        {
+          "en": "favorite",
+          "ko": "가장 좋아하는"
+        },
+        {
+          "en": "artist",
+          "ko": "화가, 예술가"
+        },
+        {
+          "en": "look like ~",
+          "ko": "~처럼 보이다"
+        },
+        {
+          "en": "paint",
+          "ko": "그리다"
+        },
+        {
+          "en": "self-portrait",
+          "ko": "자화상"
+        },
+        {
+          "en": "themselves",
+          "ko": "그들 자신"
+        },
+        {
+          "en": "find out",
+          "ko": "알아내다"
+        },
+        {
+          "en": "Dutch",
+          "ko": "네덜란드의"
+        },
+        {
+          "en": "famous",
+          "ko": "유명한"
+        },
+        {
+          "en": "in one’s lifetime",
+          "ko": "일생 동안, 살아생전에"
+        },
+        {
+          "en": "lifetime",
+          "ko": "일생, 평생, 생애"
+        },
+        {
+          "en": "move",
+          "ko": "이사하다, 옮기다"
+        },
+        {
+          "en": "model",
+          "ko": "모델"
+        },
+        {
+          "en": "too",
+          "ko": "너무"
+        },
+        {
+          "en": "expensive",
+          "ko": "비싼"
+        },
+        {
+          "en": "think",
+          "ko": "생각하다"
+        },
+        {
+          "en": "start",
+          "ko": "시작하다"
+        },
+        {
+          "en": "himself",
+          "ko": "그 자신"
+        },
+        {
+          "en": "different",
+          "ko": "다른"
+        },
+        {
+          "en": "look at ~",
+          "ko": "~을 보다, 살피다"
+        },
+        {
+          "en": "painting",
+          "ko": "그림"
+        },
+        {
+          "en": "bright",
+          "ko": "밝은"
+        },
+        {
+          "en": "other",
+          "ko": "다른 것[사람]"
+        },
+        {
+          "en": "Mexican",
+          "ko": "멕시코의"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "leg",
+          "ko": "다리"
+        },
+        {
+          "en": "become",
+          "ko": "~이 되다"
+        },
+        {
+          "en": "weak",
+          "ko": "약한"
+        },
+        {
+          "en": "get well",
+          "ko": "나아지다, 회복하다"
+        },
+        {
+          "en": "help",
+          "ko": "돕다"
+        },
+        {
+          "en": "like",
+          "ko": "~처럼, ~와 같은"
+        },
+        {
+          "en": "terrible",
+          "ko": "끔찍한, 지독한"
+        },
+        {
+          "en": "accident",
+          "ko": "사고"
+        },
+        {
+          "en": "stay",
+          "ko": "머물다"
+        },
+        {
+          "en": "hospital",
+          "ko": "병원"
+        },
+        {
+          "en": "for a long time",
+          "ko": "오랫동안"
+        },
+        {
+          "en": "herself",
+          "ko": "그녀 자신"
+        },
+        {
+          "en": "look",
+          "ko": "~하게 보이다"
+        },
+        {
+          "en": "strong",
+          "ko": "강한"
+        },
+        {
+          "en": "anyone",
+          "ko": "누구, 누구나"
+        },
+        {
+          "en": "reason",
+          "ko": "이유"
+        },
+        {
+          "en": "have ~ in common",
+          "ko": "~을 공통적으로 지니다"
+        },
+        {
+          "en": "common",
+          "ko": "공동의, 공통의"
+        },
+        {
+          "en": "touch",
+          "ko": "감동시키다"
+        },
+        {
+          "en": "heart",
+          "ko": "마음"
+        }
+      ],
+      "english_definitions": [
+        {
+          "en": "artist",
+          "definition": "a person who makes art"
+        },
+        {
+          "en": "different",
+          "definition": "not the same"
+        },
+        {
+          "en": "terrible",
+          "definition": "very bad and making people feel afraid or unhappy"
+        },
+        {
+          "en": "photo",
+          "definition": "a picture made with a camera"
+        },
+        {
+          "en": "favorite",
+          "definition": "liked more than all others"
+        },
+        {
+          "en": "heart",
+          "definition": "the part of a person that feels love or emotions"
+        },
+        {
+          "en": "Mexican",
+          "definition": "from or about Mexico"
+        },
+        {
+          "en": "help",
+          "definition": "to do something for another person"
+        },
+        {
+          "en": "fun",
+          "definition": "enjoyable and making people happy"
+        },
+        {
+          "en": "stay",
+          "definition": "be in one place for some time"
+        },
+        {
+          "en": "wonderful",
+          "definition": "very good and giving great pleasure"
+        },
+        {
+          "en": "voice",
+          "definition": "the sounds a person makes when speaking or singing"
+        },
+        {
+          "en": "cool",
+          "definition": "stylish or impressive in look or feeling"
+        },
+        {
+          "en": "paint",
+          "definition": "to make a picture with colors"
+        },
+        {
+          "en": "festival",
+          "definition": "a special event with music, food, or fun activities"
+        },
+        {
+          "en": "painting",
+          "definition": "a picture made with paint"
+        },
+        {
+          "en": "find out",
+          "definition": "to discover or learn something"
+        },
+        {
+          "en": "model",
+          "definition": "a person who sits or stands for an artist or photographer to make a picture"
+        },
+        {
+          "en": "famous",
+          "definition": "known by many people"
+        },
+        {
+          "en": "touch",
+          "definition": "to make someone feel deep emotion"
+        },
+        {
+          "en": "weak",
+          "definition": "not strong and not able to do things easily"
+        },
+        {
+          "en": "picture",
+          "definition": "a drawing or photo that shows something"
+        },
+        {
+          "en": "strong",
+          "definition": "having great power in the body or mind"
+        },
+        {
+          "en": "reason",
+          "definition": "the cause of something"
+        },
+        {
+          "en": "move",
+          "definition": "to change place and go to another place"
+        },
+        {
+          "en": "accident",
+          "definition": "something bad that happens by chance"
+        },
+        {
+          "en": "amazing",
+          "definition": "very surprising and hard to believe"
+        },
+        {
+          "en": "bright",
+          "definition": "giving a lot of light or looking full of light"
+        },
+        {
+          "en": "expensive",
+          "definition": "costing a lot of money"
+        },
+        {
+          "en": "start",
+          "definition": "to begin something"
+        },
+        {
+          "en": "hospital",
+          "definition": "a place where sick or hurt people get care"
+        },
+        {
+          "en": "sick",
+          "definition": "not healthy and feeling bad in the body or mind"
+        },
+        {
+          "en": "get well",
+          "definition": "to become healthy again"
+        },
+        {
+          "en": "interesting",
+          "definition": "making people want to know more or pay attention"
+        },
+        {
+          "en": "magic",
+          "definition": "done by a magician to surprise and entertain people"
+        },
+        {
+          "en": "self-portrait",
+          "definition": "a picture of a person made by himself or herself"
+        },
+        {
+          "en": "think",
+          "definition": "to have ideas in your mind"
+        },
+        {
+          "en": "same",
+          "definition": "not different in any way"
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "word_list": [
+        {
+          "en": "touching",
+          "ko": "감동적인"
+        },
+        {
+          "en": "weekend",
+          "ko": "주말"
+        },
+        {
+          "en": "watch",
+          "ko": "보다, 관람하다"
+        },
+        {
+          "en": "a lot",
+          "ko": "많이"
+        },
+        {
+          "en": "go ice skating",
+          "ko": "스케이트를 타러 가다"
+        },
+        {
+          "en": "take a(n) ~ lesson",
+          "ko": "~ 강습을 듣다"
+        },
+        {
+          "en": "fun",
+          "ko": "재미있는"
+        },
+        {
+          "en": "volleyball",
+          "ko": "배구"
+        },
+        {
+          "en": "cheer for ~",
+          "ko": "~을 응원하다"
+        },
+        {
+          "en": "favorite",
+          "ko": "가장 좋아하는"
+        },
+        {
+          "en": "exciting",
+          "ko": "신나는, 흥미진진한"
+        },
+        {
+          "en": "win",
+          "ko": "이기다"
+        },
+        {
+          "en": "ride",
+          "ko": "타다"
+        },
+        {
+          "en": "snow",
+          "ko": "눈이 내리다; 눈"
+        },
+        {
+          "en": "all day",
+          "ko": "하루 종일, 온종일"
+        },
+        {
+          "en": "yesterday",
+          "ko": "어제"
+        },
+        {
+          "en": "cover",
+          "ko": "덮다"
+        },
+        {
+          "en": "everything",
+          "ko": "모든 것"
+        },
+        {
+          "en": "beautiful",
+          "ko": "아름다운"
+        },
+        {
+          "en": "outside",
+          "ko": "밖으로"
+        },
+        {
+          "en": "snowball fight",
+          "ko": "눈싸움"
+        },
+        {
+          "en": "snowman",
+          "ko": "눈사람"
+        },
+        {
+          "en": "little",
+          "ko": "작은"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "grade",
+          "ko": "학년"
+        },
+        {
+          "en": "one day",
+          "ko": "어느 날"
+        },
+        {
+          "en": "class",
+          "ko": "수업; 반, 학급"
+        },
+        {
+          "en": "ask",
+          "ko": "묻다"
+        },
+        {
+          "en": "meaning",
+          "ko": "의미"
+        },
+        {
+          "en": "mean",
+          "ko": "의미하다, 뜻하다"
+        },
+        {
+          "en": "answer",
+          "ko": "대답하다"
+        },
+        {
+          "en": "everyone",
+          "ko": "모든 사람"
+        },
+        {
+          "en": "country",
+          "ko": "나라, 국가"
+        },
+        {
+          "en": "agree",
+          "ko": "동의하다"
+        },
+        {
+          "en": "agree on ~",
+          "ko": "~에 동의하다"
+        },
+        {
+          "en": "on the way home",
+          "ko": "집에 오는[가는] 길에"
+        },
+        {
+          "en": "street",
+          "ko": "거리, 도로"
+        },
+        {
+          "en": "pick ~ up",
+          "ko": "~을 줍다, 집다"
+        },
+        {
+          "en": "idea",
+          "ko": "생각, 아이디어"
+        },
+        {
+          "en": "by the end of ~",
+          "ko": "~의 끝 무렵에"
+        },
+        {
+          "en": "end",
+          "ko": "끝"
+        },
+        {
+          "en": "classmate",
+          "ko": "학급 친구"
+        },
+        {
+          "en": "use",
+          "ko": "사용하다"
+        },
+        {
+          "en": "borrow",
+          "ko": "빌리다"
+        },
+        {
+          "en": "pretty",
+          "ko": "예쁜, 귀여운"
+        },
+        {
+          "en": "call",
+          "ko": "부르다"
+        },
+        {
+          "en": "real",
+          "ko": "진짜의, 실제의"
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다"
+        },
+        {
+          "en": "really",
+          "ko": "정말로"
+        },
+        {
+          "en": "too",
+          "ko": "너무"
+        },
+        {
+          "en": "late",
+          "ko": "늦은"
+        },
+        {
+          "en": "take ~ out",
+          "ko": "~을 꺼내다"
+        },
+        {
+          "en": "letter",
+          "ko": "편지"
+        },
+        {
+          "en": "some day",
+          "ko": "(미래의) 언젠가"
+        },
+        {
+          "en": "more and more",
+          "ko": "점점 더 많은"
+        },
+        {
+          "en": "other",
+          "ko": "다른"
+        },
+        {
+          "en": "soon",
+          "ko": "곧, 머지않아"
+        },
+        {
+          "en": "whole",
+          "ko": "전체의, 모든"
+        },
+        {
+          "en": "pass",
+          "ko": "(시간이) 흐르다"
+        },
+        {
+          "en": "graduate",
+          "ko": "졸업하다"
+        },
+        {
+          "en": "forget",
+          "ko": "잊다"
+        },
+        {
+          "en": "receive",
+          "ko": "받다"
+        },
+        {
+          "en": "package",
+          "ko": "소포"
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전"
+        },
+        {
+          "en": "note",
+          "ko": "메모, 쪽지"
+        },
+        {
+          "en": "page",
+          "ko": "페이지, 쪽"
+        },
+        {
+          "en": "believe",
+          "ko": "믿다"
+        },
+        {
+          "en": "Congratulations!",
+          "ko": "축하해!"
+        },
+        {
+          "en": "be on one’s side",
+          "ko": "~의 편이다"
+        },
+        {
+          "en": "side",
+          "ko": "편, 입장"
+        },
+        {
+          "en": "beginning",
+          "ko": "처음, 시작"
+        },
+        {
+          "en": "guy",
+          "ko": "사람, 남자"
+        },
+        {
+          "en": "play a role",
+          "ko": "역할을 하다, 한 몫을 하다"
+        },
+        {
+          "en": "role",
+          "ko": "역할"
+        },
+        {
+          "en": "hope",
+          "ko": "바라다, 희망하다"
+        },
+        {
+          "en": "understand",
+          "ko": "이해하다"
+        }
+      ],
+      "english_definitions": [
+        {
+          "en": "duck",
+          "definition": "a water bird that has a flat beak and swims on water"
+        },
+        {
+          "en": "real",
+          "definition": "not fake, actually existing"
+        },
+        {
+          "en": "meaning",
+          "definition": "the idea or message that a word or sign gives"
+        },
+        {
+          "en": "receive",
+          "definition": "to get something that someone gives you"
+        },
+        {
+          "en": "answer",
+          "definition": "to give a reply to a question or call"
+        },
+        {
+          "en": "graduate",
+          "definition": "to finish school and get a final certificate"
+        },
+        {
+          "en": "forget",
+          "definition": "to not remember something you knew before"
+        },
+        {
+          "en": "grade",
+          "definition": "a level in school that shows how many years a student has studied"
+        },
+        {
+          "en": "use",
+          "definition": "to take something and do something with it"
+        },
+        {
+          "en": "believe",
+          "definition": "to think that something is true"
+        },
+        {
+          "en": "watch",
+          "definition": "to look at something for a time and pay attention to it"
+        },
+        {
+          "en": "role",
+          "definition": "the part a person has in a play, movie, or group"
+        },
+        {
+          "en": "volleyball",
+          "definition": "a game where two teams hit a ball over a net with their hands"
+        },
+        {
+          "en": "fun",
+          "definition": "making you feel happy and want to do it again"
+        },
+        {
+          "en": "idea",
+          "definition": "a thought or plan in your mind"
+        },
+        {
+          "en": "little",
+          "definition": "small in size, not big"
+        },
+        {
+          "en": "guy",
+          "definition": "a man or a person"
+        },
+        {
+          "en": "snowman",
+          "definition": "a person-shaped figure made of snow with a head and a body"
+        },
+        {
+          "en": "cover",
+          "definition": "to put something over another thing so you cannot see it"
+        },
+        {
+          "en": "whole",
+          "definition": "complete, not missing any parts"
+        },
+        {
+          "en": "call",
+          "definition": "to say someone’s name to get their attention"
+        },
+        {
+          "en": "ask",
+          "definition": "to say something to someone to get information or an answer"
+        },
+        {
+          "en": "ride",
+          "definition": "to sit on something that moves like a bike or horse and control it"
+        },
+        {
+          "en": "touching",
+          "definition": "making you feel warm emotions like love or sadness in a good way"
+        },
+        {
+          "en": "borrow",
+          "definition": "to take something from someone and give it back later"
+        },
+        {
+          "en": "country",
+          "definition": "a nation with its own land, people, and government"
+        },
+        {
+          "en": "street",
+          "definition": "a road in a city or town for cars and people to use"
+        },
+        {
+          "en": "classmate",
+          "definition": "a student who is in the same class with you"
+        },
+        {
+          "en": "agree",
+          "definition": "to say that you think the same as someone"
+        },
+        {
+          "en": "note",
+          "definition": "a short piece of writing to help you remember something"
+        },
+        {
+          "en": "pass",
+          "definition": "for time to go by"
+        },
+        {
+          "en": "outside",
+          "definition": "out of a building or room"
+        },
+        {
+          "en": "package",
+          "definition": "a box or bag with things inside, sent to someone"
+        },
+        {
+          "en": "beginning",
+          "definition": "the first part of something"
+        },
+        {
+          "en": "yesterday",
+          "definition": "the day before today"
+        },
+        {
+          "en": "dictionary",
+          "definition": "a book that shows words and their meanings"
+        },
+        {
+          "en": "win",
+          "definition": "to be better than others in a game or contest and get the first place"
+        }
+      ]
+    }
+  ]
+}
